@@ -1,0 +1,17 @@
+package day1;
+
+public class 실수유효자리 {
+	public static void main(String[] args) {
+		
+		double a = 1.2f;
+		
+		//float형
+		float f = (float)0.1234567890123; // 유효자릿수 7자리
+		System.out.println(f);
+		
+		//double형
+		double d = 0.12345678901234567989; // 유효자릿수 15자리
+		System.out.println(d);
+	}
+
+}

@@ -1,0 +1,34 @@
+계산기
+Calcurator
+	필드 
+	  n1, n2, result
+	생성자
+	   기본생성자
+	   n1, n2 초기화
+	
+	메서드 
+	  add()
+	  mul()
+class CalcTest{
+	main(){
+  	Calcurator cal = new Calcurator(5,6);
+	cal.add();
+    	println(cal.result);
+   }
+}
+
+요구사항 : 원의 면적을 계산 
+	면적 =  파이 * 반지름 * 반지름
+설계도 설계(class)
+class =  필드 + 생성자 + 메서드
+
+필드 (변수 = 데이터)
+ 반지름
+ 면적
+
+요구사항 
+ 반지름 초기화 
+ 기본 생성자
+
+메서드 (기능)
+ area(){}
